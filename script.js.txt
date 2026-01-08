@@ -1,0 +1,6 @@
+your-portfolio/
+│
+├── index.html          # Main HTML file
+├── styles.css          # CSS styles
+├── script.js           # JavaScript functionality
+└── README.md           # Optional documentation
